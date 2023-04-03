@@ -15,7 +15,6 @@ import { useRouter } from "next/router";
 import { useLanguage } from "../Provider/Navbar";
 
 const Home = ({ accordion, homePageDescription, iranState }) => {
-
   const lang = useLanguage();
   const router = useRouter();
 
@@ -34,7 +33,7 @@ const Home = ({ accordion, homePageDescription, iranState }) => {
           content="خرید بلیط هواپیما از علی‌بابا : با سابقه ترین و معتبرترین سامانه رزرو بلیط هواپیما و خرید اینترنتی بلیط هواپیما چارتر و سیستمی، قطار و اتوبوس"
         />
       </Head>
-      
+
       <div className="hidden lg:block relative w-full h-[320px] bg-white dark:bg-[#222222] ">
         <Image
           src="https://cdn.alibaba.ir/h2/desktop/assets/images/hero/hero-e1fa22fb.webp"
@@ -48,7 +47,6 @@ const Home = ({ accordion, homePageDescription, iranState }) => {
         <VehicleTravel iranState={iranState} />
       </div>
       <div className="mx-4 xl:!w-4/5 xl:mx-auto 2xl:!px-16 2xl:!w-4/5 -mt-4">
-
         <div className="hidden lg:block">
           <MainSlider />
           <TravelSupport />
@@ -100,24 +98,23 @@ const Home = ({ accordion, homePageDescription, iranState }) => {
 
 export default Home;
 
-export const getStaticProps = async ({locale}) => {
-
+export const getStaticProps = async ({ locale }) => {
   let accordion = await axios.get(
-    "http://localhost:3001/domesticFlightAccordion"
+    "https://api.alibaba.meysamzeynali.ir/domesticFlightAccordion"
   );
   accordion = accordion.data;
 
   let homePageDescription = await axios.get(
-    "http://localhost:3001/domesticFlightDescription"
+    "https://api.alibaba.meysamzeynali.ir/domesticFlightDescription"
   );
   homePageDescription = homePageDescription.data;
 
-  let iranState = await axios.get("http://localhost:3001/iranState");
+  let iranState = await axios.get("https://api.alibaba.meysamzeynali.ir/iranState");
 
   iranState = iranState.data;
   return {
     props: {
-      ...(await serverSideTranslations(locale , [
+      ...(await serverSideTranslations(locale, [
         "common",
         "navbar",
         "travelSupport",

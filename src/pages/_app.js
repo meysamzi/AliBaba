@@ -22,13 +22,13 @@ function MyApp({ Component, pageProps }) {
         />
       </Head>
       <ThemeProvider attribute="class">
-      <Navbar>
-        <BorderProvider>
-          <Component {...pageProps} />
-        </BorderProvider>
-      </Navbar>
-      <Footer />
-      <DarkMode />
+        <Navbar>
+          <BorderProvider>
+            <Component {...pageProps} />
+          </BorderProvider>
+        </Navbar>
+        <Footer />
+        <DarkMode />
       </ThemeProvider>
     </div>
   );
