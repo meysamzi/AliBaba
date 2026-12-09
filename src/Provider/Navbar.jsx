@@ -120,7 +120,7 @@ const Navbar = ({ children }) => {
                     </svg>
                     <p className="text-[10px] font-thin pt-1">
                       {lang == "fa"
-                        ? "خرید بلیط، هتل و تور"
+                        ? "متن تستی تستی، هتل و تور"
                         : "buy ticket, hotel and tour"}
                     </p>
                   </div>

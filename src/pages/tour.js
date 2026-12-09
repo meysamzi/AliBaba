@@ -27,10 +27,10 @@ const Home = ({ accordion, homePageDescription, iranState }) => {
   return (
     <div className="flex flex-col lg:mt-16 bg-[#F6F6F6] dark:bg-[#222222] h-auto ">
       <Head>
-        <title>بلیط هواپیما - خرید بلیط هواپیما | تست تست</title>
+        <title>تستی متن تستی - متن تستی تستی متن تستی | تست تست</title>
         <meta
           name="description"
-          content="خرید بلیط هواپیما از تست تست : با سابقه ترین و معتبرترین سامانه رزرو بلیط هواپیما و خرید اینترنتی بلیط هواپیما چارتر و سیستمی، قطار و اتوبوس"
+          content="متن تستی تستی متن تستی از تست تست : با سابقه ترین و معتبرترین سامانه تستی تستی متن تستی و متن تستی اینترنتی تستی متن تستی تستی و تستی تستی و تستی"
         />
       </Head>
       <AccommodationTravel iranState={iranState} />
@@ -66,7 +66,7 @@ const Home = ({ accordion, homePageDescription, iranState }) => {
           })}
 
         <h1 className="font-bold text-2xl dark:text-[#07ce39] mt-20  max-w-screen-2xl mx-auto">
-          {lang == "fa" ? "بلیط هواپیما" : "airplane ticket"}
+          {lang == "fa" ? "تستی متن تستی" : "airplane ticket"}
         </h1>
 
         {homePageDescription
