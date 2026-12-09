@@ -16,10 +16,7 @@ function MyApp({ Component, pageProps }) {
           name="description"
           content="خرید بلیط هواپیما از تست تست : با سابقه ترین و معتبرترین سامانه رزرو بلیط هواپیما و خرید اینترنتی بلیط هواپیما چارتر و سیستمی، قطار و اتوبوس"
         />
-        <link
-          rel="shortcut icon"
-          href="https://cdn.test.ir/h2/desktop/assets/images/logo-test-square-logo-small-1fb61159.svg"
-        />
+        <link rel="shortcut icon" />
       </Head>
       <ThemeProvider attribute="class">
         <Navbar>
