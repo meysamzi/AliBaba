@@ -8,12 +8,7 @@ export default function Application() {
   return (
     <div className="h-auto flex pt-3 px-4 md:px-10 xl:px-12 max-w-screen-2xl bg-white dark:border-[#1b344d] dark:bg-[#1b344d] mx-auto rounded-lg border shadow-sm  mb-20 2xl:px-12 mt-6">
       <div className="relative max-w-full ml-16 hidden md:block self-center">
-        <Image
-          src="https://cdn.alibaba.ir/h2/desktop/assets/images/app-mobile/qrcode-97ae53b8.jpg"
-          alt=""
-          layout="fill"
-          objectFit="fill"
-        />
+        <Image alt="" layout="fill" objectFit="fill" />
       </div>
       <div className="text-sm !flex flex-col justify-start  pl-4 items-start my-auto !text-justify max-h-full flex-1  lg:w-auto">
         <h2 className="font-bold lg:font-semibold text-sm lg:text-base xl:text-2xl mb-6">
@@ -33,10 +28,7 @@ export default function Application() {
       </div>
 
       <div className=" flex flex-[1] justify-center mx-auto md:ml-0 md:mr-auto !shrink-0  self-end">
-        <img
-          src="https://cdn.alibaba.ir/h/desktop/assets//app/website/src/common/assets/images/app-mobile/app-mobile@1x.webp-09aa7fed.webp "
-          className=""
-        />
+        <img className="" />
       </div>
     </div>
   );

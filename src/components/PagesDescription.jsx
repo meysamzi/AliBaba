@@ -1,12 +1,6 @@
 import Image from "next/image";
-import React from "react";
 
-export const PagesDescription = ({
-  id,
-  title,
-  description,
-  image,
-}) => {
+export const PagesDescription = ({ id, title, description, image }) => {
   return (
     <div>
       <div

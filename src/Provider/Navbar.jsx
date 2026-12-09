@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import users from "../../public/assets/user.png";
 import React, { useContext, useEffect, useState } from "react";
 import { Menu } from "@headlessui/react";
 import { useTranslation } from "next-i18next";
@@ -69,7 +68,6 @@ const Navbar = ({ children }) => {
             <Link href="/">
               <a>
                 <div className="flex">
-                  {/* <Image src={alibabaImageLogo} width={45} height={45}  /> */}
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="45"
@@ -258,13 +256,13 @@ const Navbar = ({ children }) => {
                   >
                     <Menu.Item>
                       <a className="p-2 text-sm w-auto hover:bg-[#f8fafb] dark:text-white dark:hover:text-black  hover:rounded-[10px] active:shadow-md cursor-pointer">
-                        {t("plusAlibaba")}
+                        {t("plustest")}
                       </a>
                     </Menu.Item>
                     <a className="w-auto h-[1px] bg-[#0000001A] dark:bg-white  self-stretch mx-3 min-w-[1px] max-w-full"></a>
                     <Menu.Item>
                       <a className="p-2 text-sm w-auto hover:bg-[#f8fafb] dark:text-white dark:hover:text-black  hover:rounded-[10px] active:shadow-md cursor-pointer">
-                        {t("alibabaMag")}
+                        {t("testMag")}
                       </a>
                     </Menu.Item>
                   </Menu.Items>
@@ -283,16 +281,14 @@ const Navbar = ({ children }) => {
             >
               <Link href="/">
                 <button className="flex items-center hover:bg-[#f8fafb] dark:text-white dark:hover:text-black  hover:rounded-[10px] active:shadow-md py-1 px-2">
-                  <div className="ml-2">
-                    {/* <Image src={peygiriKharid} width={20} height={20}  /> */}
-                  </div>
+                  <div className="ml-2"></div>
                   <span>{t("trackOrder")}</span>
                 </button>
               </Link>
               <Link href="/profile/account">
                 <a className="flex items-start  mr-6 hover:bg-[#f8fafb] dark:text-white dark:hover:text-black  hover:rounded-[10px] active:shadow-md py-1 px-3">
                   <div className="ml-2">
-                    <Image src={users} width={20} height={20} />
+                    <Image width={20} height={20} />
                   </div>
                   <span>{t("loginOrRegister")}</span>
                 </a>

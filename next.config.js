@@ -3,7 +3,7 @@ const { i18n } = require("./next-i18next.config");
 
 module.exports = {
   images: {
-    domains: ["cdn.alibaba.ir"],
+    domains: ["cdn.test.ir"],
   },
   i18n,
 };

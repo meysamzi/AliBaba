@@ -1,18 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import React, { useReducer } from "react";
-import footerFirstLogo from "../../public/assets/footer-first-logo.webp";
-import footerSecondLogo from "../../public/assets/footer-second-logo.webp";
-import footerThirdLogo from "../../public/assets/footer-third-logo.webp";
 import { useTranslation } from "next-i18next";
 
-
 const Footer = () => {
-
   const initialState = {
     toggle: true,
   };
-// usereducer function
+  // usereducer function
   const reducer = (state, action) => {
     switch (action.type) {
       case "makeToggle":
@@ -21,18 +16,18 @@ const Footer = () => {
         return state;
     }
   };
-//   useReducers
+  //   useReducers
   const [toggleFirstFooter, toggleFirstFooterDispatch] = useReducer(
     reducer,
-    initialState
+    initialState,
   );
   const [toggleSecondFooter, toggleSecondFooterDispatch] = useReducer(
     reducer,
-    initialState
+    initialState,
   );
   const [toggleThirdFooter, toggleThirdFooterDispatch] = useReducer(
     reducer,
-    initialState
+    initialState,
   );
 
   const { t } = useTranslation("footer");
@@ -42,7 +37,7 @@ const Footer = () => {
       <div className="w-full h-auto  mx-auto max-w-screen-2xl border border-x-0 border-t-0 mb-8 py-8">
         <ul className="flex flex-col lg:flex-row w-auto px-2 md:px-0 xl:gap-x-28  items-center lg:items-start">
           <li className="flex items-center w-auto mx-auto mb-4 justify-center !p-0">
-            <Image src={footerFirstLogo} width={150} height={150} />
+            <Image width={150} height={150} />
             <div className="flex flex-col sm:justify-center lg:justify-between w-full lg:mr-2">
               <h3 className="text-sm font-bold text-[#4b5259] dark:text-[#07ce39] mb-2 lg:mb-0">
                 {t("firstRank")}
@@ -55,7 +50,7 @@ const Footer = () => {
 
           <li className="flex w-auto mb-4 justify-between items-center lg:justify-center !p-0">
             <div className="w-32 h-24">
-              <Image src={footerSecondLogo} layout="responsive" />
+              <Image layout="responsive" />
             </div>
             <div className="flex flex-col sm:justify-center lg:justify-between w-full lg:mr-2">
               <h3 className="text-sm font-bold text-[#4b5259] dark:text-[#07ce39] mb-2 lg:mb-0">
@@ -68,7 +63,7 @@ const Footer = () => {
           </li>
 
           <li className="flex w-auto mb-4 items-center justify-between lg:justify-center !p-0">
-            <Image src={footerThirdLogo} width={150} height={150} />
+            <Image width={150} height={150} />
             <div className="flex flex-col sm:justify-center justify-between w-full lg:mr-2">
               <h3 className="text-sm font-bold text-[#4b5259] dark:text-[#07ce39] mb-2 lg:mb-0">
                 {t("Companion")}
@@ -92,7 +87,7 @@ const Footer = () => {
               onClick={() => toggleFirstFooterDispatch({ type: "makeToggle" })}
               className="text-[#424750] cursor-pointer select-none font-bold text-base mb-2"
             >
-              {t("alibaba")}
+              {t("test")}
             </p>
             <div
               className={`flex flex-col transition-all ease-out !lg:items-start lg:text-start ${
@@ -102,26 +97,24 @@ const Footer = () => {
               } `}
             >
               <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">
-                {t("aboutUs")}
-                </a>
+                <a className="text-[#81858b] text-sm mb-2">{t("aboutUs")}</a>
               </Link>
               <Link href="/">
                 <a className="text-[#81858b] text-sm mb-2">{t("callUs")}</a>
               </Link>
               <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">{t("whyAlibaba")}</a>
+                <a className="text-[#81858b] text-sm mb-2">{t("whytest")}</a>
+              </Link>
+              <Link href="/">
+                <a className="text-[#81858b] text-sm mb-2">{t("testPlus")}</a>
               </Link>
               <Link href="/">
                 <a className="text-[#81858b] text-sm mb-2">
-                {t("alibabaPlus")}
+                  {t("InsuranceSupport")}
                 </a>
               </Link>
               <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">{t("InsuranceSupport")}</a>
-              </Link>
-              <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">{t("alibabaMag")}</a>
+                <a className="text-[#81858b] text-sm mb-2">{t("testMag")}</a>
               </Link>
             </div>
           </div>
@@ -143,22 +136,28 @@ const Footer = () => {
             >
               <Link href="/">
                 <a className="text-[#81858b] text-sm mb-2">
-                {t("supportCenter")}
+                  {t("supportCenter")}
                 </a>
               </Link>
               <Link href="/">
                 <a className="text-[#81858b] text-sm mb-2">
-                {t("purchaseGuide")}
+                  {t("purchaseGuide")}
                 </a>
               </Link>
               <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">{t("refundGuide")}</a>
+                <a className="text-[#81858b] text-sm mb-2">
+                  {t("refundGuide")}
+                </a>
               </Link>
               <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">{t("termsAndConditions")}</a>
+                <a className="text-[#81858b] text-sm mb-2">
+                  {t("termsAndConditions")}
+                </a>
               </Link>
               <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">{t("questionAnswer")}</a>
+                <a className="text-[#81858b] text-sm mb-2">
+                  {t("questionAnswer")}
+                </a>
               </Link>
             </div>
           </div>
@@ -178,16 +177,24 @@ const Footer = () => {
               } `}
             >
               <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">{t("companionsClub")}</a>
+                <a className="text-[#81858b] text-sm mb-2">
+                  {t("companionsClub")}
+                </a>
               </Link>
               <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">{t("organizationalSales")}</a>
+                <a className="text-[#81858b] text-sm mb-2">
+                  {t("organizationalSales")}
+                </a>
               </Link>
               <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">{t("cooperationAgencies")}</a>
+                <a className="text-[#81858b] text-sm mb-2">
+                  {t("cooperationAgencies")}
+                </a>
               </Link>
               <Link href="/">
-                <a className="text-[#81858b] text-sm mb-2">{t("careerOpportunities")}</a>
+                <a className="text-[#81858b] text-sm mb-2">
+                  {t("careerOpportunities")}
+                </a>
               </Link>
             </div>
           </div>
@@ -196,27 +203,21 @@ const Footer = () => {
         <div className="hidden lg:flex  w-auto flex-col mr-0 lg:mr-auto">
           <div className="flex flex-row lg:flex-col justify-between">
             <div className="mb-6 w-2/5 mr-auto ">
-              <Image
-                src="https://cdn.alibaba.ir/h2/desktop/assets/images/shawl_logotype-d8721a14.svg"
-                width="100%"
-                height={14}
-                layout="responsive"
-              />
+              <Image width="100%" height={14} layout="responsive" />
             </div>
             <div className="flex justify-end gap-x-5 mb-2">
               <p className="text-[#424750] dark:text-white font-bold text-sm">
-              {t("phone")}
+                {t("phone")}
               </p>
               <p className="text-[#424750] dark:text-white font-bold text-sm">
-              {t("phoneNumber")}
+                {t("phoneNumber")}
               </p>
             </div>
-            <div className="mb-3 flex justify-between lg:ml-28">
-            </div>
+            <div className="mb-3 flex justify-between lg:ml-28"></div>
           </div>
 
           <p className="text-[#424750] dark:text-white font-bold text-sm mb-3 hidden lg:block leading-8">
-          {t("address")}
+            {t("address")}
           </p>
         </div>
       </div>
@@ -224,9 +225,7 @@ const Footer = () => {
       {/* end footem menu */}
 
       <div className="w-full py-6 border border-x-0 border-b-0 ">
-        <p className="text-xs w-full text-center">
-        {t("supportAddress")}
-        </p>
+        <p className="text-xs w-full text-center">{t("supportAddress")}</p>
       </div>
     </div>
   );

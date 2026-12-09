@@ -9,12 +9,12 @@
   "stay": "Stay",
   "hotel": "Hotel",
   "village": "Village",
-  "alibabaMag": "Alibaba Magazine",
-  "plusAlibaba": "Plus Alibaba",
+  "testMag": "test Magazine",
+  "plustest": "Plus test",
   "trackOrder": "Track Order",
   "loginOrRegister": "Login or register",
   "new": "new",
   "camps": "village",
-  "search" : "search",
-  "back" : "back"
+  "search": "search",
+  "back": "back"
 }

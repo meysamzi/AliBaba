@@ -11,14 +11,14 @@ function MyApp({ Component, pageProps }) {
   return (
     <div>
       <Head>
-        <title>بلیط هواپیما - خرید بلیط هواپیما | علی‌بابا</title>
+        <title>بلیط هواپیما - خرید بلیط هواپیما | تست تست</title>
         <meta
           name="description"
-          content="خرید بلیط هواپیما از علی‌بابا : با سابقه ترین و معتبرترین سامانه رزرو بلیط هواپیما و خرید اینترنتی بلیط هواپیما چارتر و سیستمی، قطار و اتوبوس"
+          content="خرید بلیط هواپیما از تست تست : با سابقه ترین و معتبرترین سامانه رزرو بلیط هواپیما و خرید اینترنتی بلیط هواپیما چارتر و سیستمی، قطار و اتوبوس"
         />
         <link
           rel="shortcut icon"
-          href="https://cdn.alibaba.ir/h2/desktop/assets/images/logo-alibaba-square-logo-small-1fb61159.svg"
+          href="https://cdn.test.ir/h2/desktop/assets/images/logo-test-square-logo-small-1fb61159.svg"
         />
       </Head>
       <ThemeProvider attribute="class">

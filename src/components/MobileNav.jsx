@@ -1,7 +1,6 @@
 import Link from "next/link";
 import React, { useState, useEffect, FC, useRef } from "react";
 import { useTranslation } from "next-i18next";
-import alibabaLogo from "../../public/assets/alibabaLogo.png";
 import Image from "next/image";
 import { useRouter } from "next/router";
 
@@ -70,7 +69,7 @@ const MobileNav = () => {
             "!fixed !flex !h-auto !w-auto !justify-center !mt-4 !scale-125  !z-20 !pt-0"
           }`}
         >
-          <Image src={alibabaLogo} width={120} height={20} />
+          <Image width={120} height={20} />
         </div>
       </div>
       <div className="xl:px-16 2xl:px-48 mb-32  xl:mb-0 lg:hidden ">

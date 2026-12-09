@@ -27,19 +27,15 @@ const Home = ({ accordion, homePageDescription, iranState }) => {
   return (
     <div className="flex flex-col lg:mt-16 bg-[#F6F6F6] dark:bg-[#222222] h-auto ">
       <Head>
-        <title>بلیط هواپیما - خرید بلیط هواپیما | علی‌بابا</title>
+        <title>بلیط هواپیما - خرید بلیط هواپیما | تست تست</title>
         <meta
           name="description"
-          content="خرید بلیط هواپیما از علی‌بابا : با سابقه ترین و معتبرترین سامانه رزرو بلیط هواپیما و خرید اینترنتی بلیط هواپیما چارتر و سیستمی، قطار و اتوبوس"
+          content="خرید بلیط هواپیما از تست تست : با سابقه ترین و معتبرترین سامانه رزرو بلیط هواپیما و خرید اینترنتی بلیط هواپیما چارتر و سیستمی، قطار و اتوبوس"
         />
       </Head>
 
       <div className="hidden lg:block relative w-full h-[320px] bg-white dark:bg-[#222222] ">
-        <Image
-          src="https://cdn.alibaba.ir/h2/desktop/assets/images/hero/hero-e1fa22fb.webp"
-          objectFit={"cover"}
-          layout={"fill"}
-        />
+        <Image objectFit={"cover"} layout={"fill"} />
       </div>
       <VehiclesContainer />
       <div className="mx-4 xl:!w-4/5 xl:mx-auto  2xl:!px-16 2xl:!w-4/5 -mt-4  !z-[2] ">
@@ -100,14 +96,14 @@ export default Home;
 
 export const getStaticProps = async ({ locale }) => {
   let accordion = await axios.get(
-    "https://api.alibaba.meysamzeynali.ir/domesticFlightAccordion"
+    "http://localhost:3001/domesticFlightAccordion",
   );
   accordion = accordion.data;
   let homePageDescription = await axios.get(
-    "https://api.alibaba.meysamzeynali.ir/domesticFlightDescription"
+    "http://localhost:3001/domesticFlightDescription",
   );
   homePageDescription = homePageDescription.data;
-  let iranState = await axios.get("https://api.alibaba.meysamzeynali.ir/iranState");
+  let iranState = await axios.get("http://localhost:3001/iranState");
   iranState = iranState.data;
   return {
     props: {
